@@ -2,6 +2,17 @@ Welcome to the mailme wiki!
 
 ''mailme'' is a fun little utility for people like myself that find themselves on servers without sendmail configured and they need to email themselves something via the command line quickly.  Simply the command will take as arguments filenames or stdin and using a config file connect to a SMTP server of your choice and email.  That's about it, nothing too spectacular just a simple tool written in python. 
 
+==Install==
+I don't have an installer just yet but to use install pip on your OS of choice.  E.g. for ubuntu type:
+ sudo apt install python-pip
+I use the following packages that can be installed with pip:
+* appdirs
+* configparser
+Once all packages are installed you can run mailme, an STDOUT message will tell you what config file to add your credentials to.
+ 
+ $ ./mailme 
+ please provide settings to /home/username/.config/MailMe/0.1/mailme.ini
+
 ==Examples==
 
 Mail a single file
