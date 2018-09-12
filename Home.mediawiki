@@ -1,0 +1,18 @@
+Welcome to the mailme wiki!
+
+''mailme'' is a fun little utility for people like myself that find themselves on servers without sendmail configured and they need to email themselves something via the command line quickly.  Simply the command will take as arguments filenames or stdin and using a config file connect to a SMTP server of your choice and email.  That's about it, nothing too spectacular just a simple tool written in python. 
+
+==Examples==
+
+Mail a single file
+ mailme filea.txt 
+Mail multiple files 
+ mailme filea.txt fileb.txt 
+Mail stdin as an attachment
+ echo Hello World\! | mailme --filename HelloWorld.txt
+Mail multiple recipients
+ mailme --to rstouffer@example.com,tstouffer@example.com
+ 
+==Config File==
+The first run of mailme will create a config file and ask you to populate some data like the smtp server username and plane text password.  The next time you run mailme will find the password and encrypt the password in the config file. 
+
